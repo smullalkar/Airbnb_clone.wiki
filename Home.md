@@ -18,14 +18,14 @@ write to config.py
 > SECRET_KEY = 'some_key'
 > SQLALCHEMY_DATABASE_URI = 'mysql://root:Password@localhost/DB_name' 
 
-> virtualenv venv
-> source venv/bin/activate
-> pip3 install requiremnts.txt
-> export FLASK_APP=run.py
-> export FLASK_ENV=development
-> flask db init
-> flask db migrate
-> flask db upgrade
-> flask run
+* virtualenv venv
+* source venv/bin/activate
+* pip3 install requiremnts.txt
+* export FLASK_APP=run.py
+* export FLASK_ENV=development
+* flask db init
+* flask db migrate
+* flask db upgrade
+* flask run
 
 
