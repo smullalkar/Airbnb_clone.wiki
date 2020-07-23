@@ -15,8 +15,8 @@ cd /Airbnb_clone/server
 
 go to /Airbnb_clone/server/instance
 write to config.py
-> SECRET_KEY = 'some_key'
-> SQLALCHEMY_DATABASE_URI = 'mysql://root:Password@localhost/DB_name' 
+* SECRET_KEY = 'some_key'
+* SQLALCHEMY_DATABASE_URI = 'mysql://root:Password@localhost/DB_name' 
 
 * virtualenv venv
 * source venv/bin/activate
