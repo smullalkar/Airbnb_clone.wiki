@@ -12,7 +12,7 @@ PARAMS
   `"dob": "1994:04:04"`
 `}`
 
-**RESPONSE**
+### RESPONSE
 Success (Status Code - 200)
 
 `{`
@@ -37,7 +37,7 @@ PARAMS
   `"password": "secret"`
 `}`
 
-**RESPONSE**
+### RESPONSE
 Success (Status Code - 200)
 
 `{`
@@ -48,7 +48,7 @@ Success (Status Code - 200)
 
 Failure (Status Code - 401)
 
-{
-  "error": true,
-  "message": "Invalid login creadentials"
-}
+`{`
+  `"error": true,`
+  `"message": "Invalid login creadentials"`
+`}`
