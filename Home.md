@@ -1,7 +1,7 @@
 
 # **Airbnb_clone**
 
-## **API Documentation**
+## **BACKEND**
 
 ### Requirements
 
