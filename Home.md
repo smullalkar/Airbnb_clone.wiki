@@ -10,10 +10,11 @@ python version 2.7 or more
 python --version
 
 ### Running Server
-git clone https://github.com/smullalkar/Airbnb_clone.git
-cd /Airbnb_clone/server
+* git clone https://github.com/smullalkar/Airbnb_clone.git
+* cd /Airbnb_clone/server
 
-go to /Airbnb_clone/server/instance
+* go to /Airbnb_clone/server/instance
+
 write to config.py
 * SECRET_KEY = 'some_key'
 * SQLALCHEMY_DATABASE_URI = 'mysql://root:Password@localhost/DB_name' 
