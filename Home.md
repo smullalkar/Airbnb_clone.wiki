@@ -15,10 +15,11 @@ python --version
 
 * go to /Airbnb_clone/server/instance
 
-write to config.py
-* SECRET_KEY = 'some_key'
-* SQLALCHEMY_DATABASE_URI = 'mysql://root:Password@localhost/DB_name' 
+## write to config.py
+SECRET_KEY = 'some_key'
+SQLALCHEMY_DATABASE_URI = 'mysql://root:Password@localhost/DB_name' 
 
+## Execute following commands in the terminal
 * virtualenv venv
 * source venv/bin/activate
 * pip3 install requiremnts.txt
